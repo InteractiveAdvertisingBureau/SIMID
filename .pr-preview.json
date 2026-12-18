@@ -1,5 +1,5 @@
 {
-    "src_file": "index.bs",
+    "src_file": "_legacy_versions/SIMID-1.1/index.bs",
     "type": "bikeshed",
     "title": "SIVIC"
 }

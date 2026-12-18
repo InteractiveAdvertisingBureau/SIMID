@@ -1,23 +1,20 @@
 # Secure Interactive Media Interface Definition (SIMID)
 
-The latest human-readable version is available at https://interactiveadvertisingbureau.github.io/SIMID/
+Read the current [SIMID 1.2 specification](SIMID_1.2_spec.md).
 
-* [SIMID version 1.0](https://interactiveadvertisingbureau.github.io/SIMID/simid-1.0.html)
-* [SIMID version 1.0.1]( https://interactiveadvertisingbureau.github.io/SIMID/simid-1.0.1.html)
-* [SIMID version 1.1]( https://interactiveadvertisingbureau.github.io/SIMID/simid-1.1.0.html)
+See the [release notes](SIMID_release_notes.md) for the version history and repository path changes. IAB Tech Lab maintains the [SIMID standards page](https://iabtechlab.com/standards/simid/).
 
-The sample implementation is available at https://interactiveadvertisingbureau.github.io/SIMID/examples/player/simid_player.html
+## Previous versions
 
-Home page on iabtechlab.com - https://iabtechlab.com/SIMID
+- [SIMID 1.1 release archive](https://interactiveadvertisingbureau.github.io/SIMID/_legacy_versions/SIMID-1.1/SIMID_1.1_spec_release_archive.html)
+- [SIMID 1.1 post-release living-standard snapshot](https://interactiveadvertisingbureau.github.io/SIMID/_legacy_versions/SIMID-1.1/SIMID_1.1_spec_post_release.html)
+- [SIMID 1.0.1](https://interactiveadvertisingbureau.github.io/SIMID/_legacy_versions/SIMID-1.0.1/SIMID_1.0.1_spec.html)
+- [SIMID 1.0](https://interactiveadvertisingbureau.github.io/SIMID/_legacy_versions/SIMID-1.0/SIMID_1.0_spec.html)
+
+Try the [sample player](https://interactiveadvertisingbureau.github.io/SIMID/examples/player/simid_player.html) or [run the demo locally](examples/README.md).
 
 ## Contributing
 
-1. Check out this repository to your local machine.
+Propose edits to the current specification in [`SIMID_1.2_spec.md`](SIMID_1.2_spec.md).
 
-2. Run `scripts/watch.sh` inside your local copy. This will automatically build `index.html` every time you save a change to `index.bs`.
-
-3. Create a branch to store specific edits you want to contribute.
-
-4. Make changes to `index.bs` and check the updated version of `index.html` for your changes.
-
-5. Commit your changes and file a pull request to get them reviewed and merged.
+For maintenance of the SIMID 1.1 post-release snapshot, edit [`index.bs`](_legacy_versions/SIMID-1.1/index.bs) and run [`scripts/build.sh`](scripts/build.sh) to regenerate [`SIMID_1.1_spec_post_release.html`](_legacy_versions/SIMID-1.1/SIMID_1.1_spec_post_release.html). Run [`scripts/watch.sh`](scripts/watch.sh) to rebuild when `index.bs` changes. Include the source and its rebuilt HTML in the same pull request.

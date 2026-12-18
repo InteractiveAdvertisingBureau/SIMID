@@ -2,8 +2,8 @@
 
 set -e
 
-INPUT=index.bs
-OUTPUT=index.html
+INPUT=_legacy_versions/SIMID-1.1/index.bs
+OUTPUT=_legacy_versions/SIMID-1.1/SIMID_1.1_spec_post_release.html
 
 cd "$( dirname "$0" )/.."
 

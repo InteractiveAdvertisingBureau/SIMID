@@ -20,106 +20,106 @@ Establishes a common and secure communication protocol between media (video and 
 
 ## Table of Contents 
  
-- [Abstract](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#abstract)	
-- [1. Version](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#1-version)	
-- [2. Executive Summary](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#2-executive-summary)	 
-- [2.1. SIMID vs. VPAID Comparison](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#21-simid-vs-vpaid-comparison)	 
-- [2.2. Intended Audience](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#22-intended-audience)	 
-- [2.3. Changes In SIMID 1.2](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#23-changes-in-simid-12z)	 
-- [3. Introduction](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#3-introduction)	 
-- [3.1. SIMID Interactive Creative Nature](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#31-simid-interactive-creative-nature)	 
-- [3.2. SIMID Ad Serving Flow](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#32-simid-ad-serving-flow)	
-- [3.3. Player and Creative Communication](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#33-player-and-creative-communication)	 
-- [3.4. Audio Only in a Web Player](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#34-audio-only-in-a-web-player)	 
-- [3.5. Scope and Limitations](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#35-scope-and-limitations)	 
-- [3.5.1. Privacy Compliance](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#351-privacy-compliance)	
-- [3.6. Introduction to Nonlinear Ads](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#36-introduction-to-nonlinear-ads)	
-- [3.6.1. L-Shaped Ads (L Squeeze backs)](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#361-l-shaped-ads-l-squeeze-backs)	
-- [3.6.2. Nonlinear Ads VAST Response](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#362-nonlinear-ads-vast-response)	
-- [4. API Reference](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#4-api-reference)	
-- [4.1. Reference Table](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#41-reference-table)	
-- [4.2. Messages Triggered by Media Element Events](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#42-messages-triggered-by-media-element-events)	
-- [4.2.1. SIMID:Media:durationchange](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#421-simidmediadurationchange)	
-- [4.2.2. SIMID:Media:ended](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#422-simidmediaended)	
-- [4.2.3. SIMID:Media:error](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#423-simidmediaerror)	
-- [4.2.4. SIMID:Media:pause](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#424-simidmediapause)	
-- [4.2.5. SIMID:Media:play](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#425-simidmediaplay)	
-- [4.2.6. SIMID:Media:playing](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#426-simidmediaplaying)	
-- [4.2.7. SIMID:Media:seeked](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#427-simidmediaseeked)	
-- [4.2.8. SIMID:Media:seeking](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#428-simidmediaseeking)
-- [4.2.9. SIMID:Media:stalled](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#429-simidmediastalled)	
-- [4.2.10. SIMID:Media:timeupdate](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#4210-simidmediatimeupdate)	
-- [4.2.11. SIMID:Media:volumechange](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#4211-simidmediavolumechange)	
-- [4.3. Messages from the player](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#43-messages-from-the-player)	 
-- [4.3.1. SIMID:Player:adSkipped](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#431-simidplayeradskipped)	
-- [4.3.2. SIMID:Player:adStopped](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#432-simidplayeradstopped)	
-- [4.3.3. SIMID:Player:appBackgrounded](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#433-simidplayerappbackgrounded)	
-- [4.3.4. SIMID:Player:appForegrounded](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#434-simidplayerappforegrounded)	
-- [4.3.5. SIMID:Player:collapseNonlinear](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#435-simidplayercollapsenonlinear)	
-- [4.3.6. SIMID:Player:fatalError](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#436-simidplayerfatalerror)	
-- [4.3.7. SIMID:Player:init](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#437-simidplayerinit)	
-- [4.3.8. SIMID:Player:log](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#438-simidplayerlog)	
-- [4.3.9. SIMID:Player:resize](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#439-simidplayerresize)	
-- [4.3.10. SIMID:Player:startCreative](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#4310-simidplayerstartcreative)	
-- [4.4. Messages from the Creative to the Player](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#44-messages-from-the-creative-to-the-player)	 
-- [4.4.1. SIMID:Creative:clickThru](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#441-simidcreativeclickthru)	
-- [4.4.2. SIMID:Creative:collapseNonlinear](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#442-simidcreativecollapsenonlinear)	
-- [4.4.3. SIMID:Creative:expandNonlinear](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#443-simidcreativeexpandnonlinear)	
-- [4.4.4. SIMID:Creative:fatalError](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#444-simidcreativefatalerror)	
-- [4.4.5. SIMID:Creative:getMediaState](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#445-simidcreativegetmediastate)	
-- [4.4.6. SIMID:Creative:log](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#446-simidcreativelog)	
-- [4.4.7. SIMID:Creative:reportTracking](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#447-simidcreativereporttracking)	
-- [4.4.8. SIMID:Creative:requestChangeAdDuration](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#448-simidcreativerequestchangeadduration)	
-- [4.4.9. SIMID:Creative:requestChangeVolume](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#449-simidcreativerequestchangevolume)	
-- [4.4.10. SIMID:Creative:requestFullscreen](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#4410-simidcreativerequestfullscreen)	
-- [4.4.11. SIMID:Creative:requestExitFullscreen](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#4411-simidcreativerequestexitfullscreen)	
-- [4.4.12. SIMID:Creative:requestNavigation](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#4412-simidcreativerequestnavigation)	
-- [4.4.13. SIMID:Creative:requestPause](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#4413-simidcreativerequestpause)	
-- [4.4.14. SIMID:Creative:requestPlay](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#4414-simidcreativerequestplay)	
-- [4.4.15. SIMID:Creative:requestResize](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#4415-simidcreativerequestresize)	
-- [4.4.16. SIMID:Creative:requestSkip](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#4416-simidcreativerequestskip)	
-- [4.4.17. SIMID:Creative:requestStop](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#4417-simidcreativerequeststop)	
-- [5. Referencing a SIMID creative from VAST](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#5-referencing-a-simid-creative-from-vast)	
-- [6. Common Workflows](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#6-common-workflows)	
-- [6.1. How to Handle Ad Loading](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#61-how-to-handle-ad-loading)	 
-- [6.2. Typical Initialization WorkFlow](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#62-typical-initialization-workflow)	 
-- [6.3. Typical Start Creative WorkFlow](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#63-typical-start-creative-workflow) 
-- [6.4. Uninterrupted Initialization WorkFlow](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#64-uninterrupted-initialization-workflow)	
-- [6.5. Creative Delays Resolving Init](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#65-creative-delays-resolving-init)	 
-- [6.6. Creative Rejects Init](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#66-creative-rejects-init)	
-- [6.7. Nonlinear Initialization and Start WorkFlow](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#67-nonlinear-initialization-and-start-workflow)	
-- [6.8. How to Handle Ad Playback](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#68-how-to-handle-ad-playback)	
-- [6.8.1. Ad Pause](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#681-ad-pause)	
-- [6.8.2. Ad Resizing and Fullscreen](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#682-ad-resizing-and-fullscreen)	
-- [6.9. How to Handle Ad End and Unload](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#69-how-to-handle-ad-end-and-unload)	
-- [6.9.1. Player Skips Ad](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#691-player-skips-ad)	
-- [6.9.2. Creative Skips Ad](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#692-creative-skips-ad)	
-- [6.9.3. Ad Ends Before Media Completion](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#693-ad-ends-before-media-completion)	
-- [6.9.4. Ad Completes at Media Completion](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#694-ad-completes-at-media-completion)	
-- [6.9.5. Ad Errors Out](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#695-ad-errors-out)	
-- [6.9.6. Ad Requests Stop](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#696-ad-requests-stop)	
-- [6.10. Ad Duration Changed Workflow](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#610-ad-duration-changed-workflow)	 
-- [6.10.1. Ad Extends Beyond Media Completion](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#6101-ad-extends-beyond-media-completion)	
-- [6.10.2. Ad Duration Changed Workflow - Known Time](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#6102-ad-duration-changed-workflow---known-time)	
-- [6.10.3. Ad Duration Changed Workflow - Unknown Time](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#6103-ad-duration-changed-workflow---unknown-time)	
-- [6.11. User Experience](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#611-user-experience)	
-- [7. Error Handling and Timeouts](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#7-error-handling-and-timeouts)	
-- [8. Messaging Protocol](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#8-messaging-protocol)	
-- [8.1. Data Layer](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#81-data-layer)	
-- [8.1.1. Data Structure](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#811-data-structure)	
-- [8.2. Messages Categories](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#82-messages-categories)	 
-- [8.2.1. resolve Messages](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#821-resolve-messages)	
-- [8.2.2. reject Messages](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#822-reject-messages)	 
-- [8.3. Transport Layer](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#83-transport-layer)	 
-- [8.3.1. postMessage Transport](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#831-postmessage-transport)	 
-- [8.3.2. Message Serialization](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#832-message-serialization)	 
-- [8.4. Session Layer](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#84-session-layer)	
-- [8.4.1. Establishing a New Session](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#841-establishing-a-new-session)	
-- [8.4.2. Session Establishing Delays and Failures](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#842-session-establishing-delays-and-failures)	 
-- [9. Error Codes](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#9-error-codes)	 
-- [10. Terminology](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#10-terminology)	
-- [Conformance](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#conformance)	
-- [IDL Index](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#idl-index)
+- [Abstract](#abstract)
+- [1. Version](#1-version)
+- [2. Executive Summary](#2-executive-summary)
+- [2.1. SIMID vs. VPAID Comparison](#21-simid-vs-vpaid-comparison)
+- [2.2. Intended Audience](#22-intended-audience)
+- [2.3. Changes In SIMID 1.2](#23-changes-in-simid-12)
+- [3. Introduction](#3-introduction)
+- [3.1. SIMID Interactive Creative Nature](#31-simid-interactive-creative-nature)
+- [3.2. SIMID Ad Serving Flow](#32-simid-ad-serving-flow)
+- [3.3. Player and Creative Communication](#33-player-and-creative-communication)
+- [3.4. Audio Only in a Web Player](#34-audio-only-in-a-web-player)
+- [3.5. Scope and Limitations](#35-scope-and-limitations)
+- [3.5.1. Privacy Compliance](#351-privacy-compliance)
+- [3.6. Introduction to Nonlinear Ads](#36-introduction-to-nonlinear-ads)
+- [3.6.1. L-Shaped Ads (L Squeeze backs)](#361-l-shaped-ads-l-squeeze-backs)
+- [3.6.2. Nonlinear Ads VAST Response](#362-nonlinear-ads-vast-response)
+- [4. API Reference](#4-api-reference)
+- [4.1. Reference Table](#41-reference-table)
+- [4.2. Messages Triggered by Media Element Events](#42-messages-triggered-by-media-element-events)
+- [4.2.1. SIMID:Media:durationchange](#421-simidmediadurationchange)
+- [4.2.2. SIMID:Media:ended](#422-simidmediaended)
+- [4.2.3. SIMID:Media:error](#423-simidmediaerror)
+- [4.2.4. SIMID:Media:pause](#424-simidmediapause)
+- [4.2.5. SIMID:Media:play](#425-simidmediaplay)
+- [4.2.6. SIMID:Media:playing](#426-simidmediaplaying)
+- [4.2.7. SIMID:Media:seeked](#427-simidmediaseeked)
+- [4.2.8. SIMID:Media:seeking](#428-simidmediaseeking)
+- [4.2.9. SIMID:Media:stalled](#429-simidmediastalled)
+- [4.2.10. SIMID:Media:timeupdate](#4210-simidmediatimeupdate)
+- [4.2.11. SIMID:Media:volumechange](#4211-simidmediavolumechange)
+- [4.3. Messages from the player](#43-messages-from-the-player)
+- [4.3.1. SIMID:Player:adSkipped](#431-simidplayeradskipped)
+- [4.3.2. SIMID:Player:adStopped](#432-simidplayeradstopped)
+- [4.3.3. SIMID:Player:appBackgrounded](#433-simidplayerappbackgrounded)
+- [4.3.4. SIMID:Player:appForegrounded](#434-simidplayerappforegrounded)
+- [4.3.5. SIMID:Player:collapseNonlinear](#435-simidplayercollapsenonlinear)
+- [4.3.6. SIMID:Player:fatalError](#436-simidplayerfatalerror)
+- [4.3.7. SIMID:Player:init](#437-simidplayerinit)
+- [4.3.8. SIMID:Player:log](#438-simidplayerlog)
+- [4.3.9. SIMID:Player:resize](#439-simidplayerresize)
+- [4.3.10. SIMID:Player:startCreative](#4310-simidplayerstartcreative)
+- [4.4. Messages from the Creative to the Player](#44-messages-from-the-creative-to-the-player)
+- [4.4.1. SIMID:Creative:clickThru](#441-simidcreativeclickthru)
+- [4.4.2. SIMID:Creative:collapseNonlinear](#442-simidcreativecollapsenonlinear)
+- [4.4.3. SIMID:Creative:expandNonlinear](#443-simidcreativeexpandnonlinear)
+- [4.4.4. SIMID:Creative:fatalError](#444-simidcreativefatalerror)
+- [4.4.5. SIMID:Creative:getMediaState](#445-simidcreativegetmediastate)
+- [4.4.6. SIMID:Creative:log](#446-simidcreativelog)
+- [4.4.7. SIMID:Creative:reportTracking](#447-simidcreativereporttracking)
+- [4.4.8. SIMID:Creative:requestChangeAdDuration](#448-simidcreativerequestchangeadduration)
+- [4.4.9. SIMID:Creative:requestChangeVolume](#449-simidcreativerequestchangevolume)
+- [4.4.10. SIMID:Creative:requestFullscreen](#4410-simidcreativerequestfullscreen)
+- [4.4.11. SIMID:Creative:requestExitFullscreen](#4411-simidcreativerequestexitfullscreen)
+- [4.4.12. SIMID:Creative:requestNavigation](#4412-simidcreativerequestnavigation)
+- [4.4.13. SIMID:Creative:requestPause](#4413-simidcreativerequestpause)
+- [4.4.14. SIMID:Creative:requestPlay](#4414-simidcreativerequestplay)
+- [4.4.15. SIMID:Creative:requestResize](#4415-simidcreativerequestresize)
+- [4.4.16. SIMID:Creative:requestSkip](#4416-simidcreativerequestskip)
+- [4.4.17. SIMID:Creative:requestStop](#4417-simidcreativerequeststop)
+- [5. Referencing a SIMID creative from VAST](#5-referencing-a-simid-creative-from-vast)
+- [6. Common Workflows](#6-common-workflows)
+- [6.1. How to Handle Ad Loading](#61-how-to-handle-ad-loading)
+- [6.2. Typical Initialization WorkFlow](#62-typical-initialization-workflow)
+- [6.3. Typical Start Creative WorkFlow](#63-typical-start-creative-workflow)
+- [6.4. Uninterrupted Initialization WorkFlow](#64-uninterrupted-initialization-workflow)
+- [6.5. Creative Delays Resolving Init](#65-creative-delays-resolving-init)
+- [6.6. Creative Rejects Init](#66-creative-rejects-init)
+- [6.7. Nonlinear Initialization and Start WorkFlow](#67-nonlinear-initialization-and-start-workflow)
+- [6.8. How to Handle Ad Playback](#68-how-to-handle-ad-playback)
+- [6.8.1. Ad Pause](#681-ad-pause)
+- [6.8.2. Ad Resizing and Fullscreen](#682-ad-resizing-and-fullscreen)
+- [6.9. How to Handle Ad End and Unload](#69-how-to-handle-ad-end-and-unload)
+- [6.9.1. Player Skips Ad](#691-player-skips-ad)
+- [6.9.2. Creative Skips Ad](#692-creative-skips-ad)
+- [6.9.3. Ad Ends Before Media Completion](#693-ad-ends-before-media-completion)
+- [6.9.4. Ad Completes at Media Completion](#694-ad-completes-at-media-completion)
+- [6.9.5. Ad Errors Out](#695-ad-errors-out)
+- [6.9.6. Ad Requests Stop](#696-ad-requests-stop)
+- [6.10. Ad Duration Changed Workflow](#610-ad-duration-changed-workflow)
+- [6.10.1. Ad Extends Beyond Media Completion](#6101-ad-extends-beyond-media-completion)
+- [6.10.2. Ad Duration Changed Workflow - Known Time](#6102-ad-duration-changed-workflow---known-time)
+- [6.10.3. Ad Duration Changed Workflow - Unknown Time](#6103-ad-duration-changed-workflow---unknown-time)
+- [6.11. User Experience](#611-user-experience)
+- [7. Error Handling and Timeouts](#7-error-handling-and-timeouts)
+- [8. Messaging Protocol](#8-messaging-protocol)
+- [8.1. Data Layer](#81-data-layer)
+- [8.1.1. Data Structure](#811-data-structure)
+- [8.2. Messages Categories](#82-messages-categories)
+- [8.2.1. resolve Messages](#821-resolve-messages)
+- [8.2.2. reject Messages](#822-reject-messages)
+- [8.3. Transport Layer](#83-transport-layer)
+- [8.3.1. postMessage Transport](#831-postmessage-transport)
+- [8.3.2. Message Serialization](#832-message-serialization)
+- [8.4. Session Layer](#84-session-layer)
+- [8.4.1. Establishing a New Session](#841-establishing-a-new-session)
+- [8.4.2. Session Establishing Delays and Failures](#842-session-establishing-delays-and-failures)
+- [9. Error Codes](#9-error-codes)
+- [10. Terminology](#10-terminology)
+- [Conformance](#conformance)
+- [IDL Index](#idl-index)
  	  
 ## 1. Version 
 
@@ -135,7 +135,7 @@ SIMID was built with strong security from the ground up, and is designed to be s
 
 *SIMID ads sandboxing from the publisher player environment*
 
-![](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/616e2aea29b1a5d15a2c041ec665453017d9e5c9/assets/SIMID%20ads%20sandboxing.png) 
+![](images/SIMID-1.2/simid-ad-sandboxing.png)
 
 A diagram showing SIMID ads sandboxed from the publisher player environment 
 
@@ -145,7 +145,7 @@ SIMID is part of a broader effort to replace the older VPAID standard (more deta
 
 *VPAID vs. SIMID APIs*
 
-![](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/07eb0f9a057672912aa4fe1663e1adb349434176/assets/VPAID%20vs%20SIMID.png) 
+![](images/SIMID-1.2/vpaid-vs-simid.png)
   
 **SIMID vs. VPAID Comparison.**
 
@@ -173,10 +173,10 @@ The SIMID standard is geared toward the digital media advertising community. Any
 
 SIMID version 1.2 introduces the following enhancements: 
 
-1.	Details for working with L-Shaped “squeeze backs.” ([section 3.6.1](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#361-l-shaped-ads-l-squeeze-backs))
-2.	Specify unknown size (such as for responsive ads) using -1. ([section 4.3.7](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#437-simidplayerinit)) 
-3.	Session IDs must be cryptographically secure. ([section 8.4](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#84-session-layer))
-4.	Note on deep links. ([section 4.4.1](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/master/SIMID%201.2.md#441-simidcreativeclickthru)) 
+1.	Details for working with L-Shaped “squeeze backs.” ([section 3.6.1](#361-l-shaped-ads-l-squeeze-backs))
+2.	Specify unknown size (such as for responsive ads) using -1. ([section 4.3.7](#437-simidplayerinit))
+3.	Session IDs must be cryptographically secure. ([section 8.4](#84-session-layer))
+4.	Note on deep links. ([section 4.4.1](#441-simidcreativeclickthru))
  
 ## 3. Introduction
 
@@ -188,7 +188,7 @@ Compliance with SIMID requires support for all features and behaviors specificie
 
 *SIMID Assets loading*
 
-![](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/76b238d4afa3d13b12f9c79a155fa841ace53493/assets/SIMID%20Assets%20Loading.png)
+![](images/SIMID-1.2/simid-asset-loading.png)
   
 A SIMID creative can be included in a VAST document by way of an `<InteractiveCreativeFile>` element. The text within this element must be a url which returns an HTML document. When loaded into an iframe by a media player, this HTML document will define the SIMID creative’s content, and will direct the web browser or host application to load any additional assets required by that creative (images, CSS, scripts, etc.). 
 
@@ -211,7 +211,7 @@ The SIMID ad experience is delivered by a web browser or application concurrentl
 
 *SIMID creative loading and presentation process.*  
 
-![](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/598db394418a28618d39682a26162ed6d313df7b/assets/Screenshot%202026-07-23%20at%2011.26.27%20AM.png)
+![](images/SIMID-1.2/ad-serving-flow.png)
 	
 ### 3.3. Player and Creative Communication 
 
@@ -237,13 +237,13 @@ SIMID cannot be used to decide which media to show on the client pre-impression.
 
 SIMID should not be set up to measure viewability. IAB Tech Lab offers resources for measurement in its Open Measurement initiative. For more information, please visit:  
 
-[iabtechlab.com/standards/open-measurement-sdk/](iabtechlab.com/standards/open-measurement-sdk/)
+[iabtechlab.com/standards/open-measurement-sdk/](https://iabtechlab.com/standards/open-measurement-sdk/)
 
 Any use of the SIMID spec to support something other than interactive or dynamic content within the ad unit is counter to the intentions of this spec. 
 
 #### 3.5.1. Privacy Compliance 
 
-Compliance with current privacy regulations involve actions that occur during the transaction on the ad and before SIMID is loaded. As long as the ad is contained in a SIMID container, it cannot access any data the publisher may have in the player app or the environment where the player is installed (web page, mobile device, etc.). Please visit [iabtechlab.com](iabtechlab.com) to learn more about what IAB Tech Lab offers in support of your efforts to respect the privacy of consumers’ data. 
+Compliance with current privacy regulations involve actions that occur during the transaction on the ad and before SIMID is loaded. As long as the ad is contained in a SIMID container, it cannot access any data the publisher may have in the player app or the environment where the player is installed (web page, mobile device, etc.). Please visit [iabtechlab.com](https://iabtechlab.com) to learn more about what IAB Tech Lab offers in support of your efforts to respect the privacy of consumers’ data.
 
 ### 3.6. Introduction to Nonlinear Ads 
 
@@ -257,7 +257,7 @@ SIMID supports nonlinear ads by providing a nonlinear specific API. Both linear 
 
 *Nonlinear Ad User Experience* 
 
-![](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/cc23baa2dbc8feaad4e53b0ffe33f5bafe9f897c/assets/Screenshot%202026-07-23%20at%2011.27.34%20AM.png)
+![](images/SIMID-1.2/nonlinear-ad-states.png)
 
 1.	User clicks on expand button. The player pauses content and expands the creative.  
     1.	User clicks collapse button.  
@@ -985,7 +985,7 @@ Landing page address. In the cases when the creative handles landing page redire
 
 *Creative:clickThru Handling* 
 
-![](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/72a99679ee09615c22eed8a5b1983897e602fb93/assets/Screenshot%202026-07-23%20at%2011.29.25%20AM.png)
+![](images/SIMID-1.2/creative-click-through.png)
 	
 1.	User clicks on clickthrough button. 
 2.	Creative sets `playerHandles = true` and posts § 4.4.1 SIMID:Creative:clickThru message. 
@@ -1021,7 +1021,7 @@ When the creative is ready to collapse, it posts a `Creative:collapseNonlinear` 
 
 *Creative:collapseNonlinear Handling* 
 
-![](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/f4933dc773f3abd3d99af77474da42c70625ffb0/assets/Screenshot%202026-07-23%20at%2011.30.51%20AM.png)
+![](images/SIMID-1.2/creative-collapse-nonlinear.png)
 	
 1.	User clicks on collapse button. 
 2.	Creative posts § 4.4.2 SIMID:Creative:collapseNonlinear message. 
@@ -1043,7 +1043,7 @@ If the player communicates to the creative that it has no capacity to expand the
 
 *Creative:expandNonlinear Handling* 
 
-![](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/40daa11cc808f13571769d0dc09c8bcbeb01c3e1/assets/Screenshot%202026-07-23%20at%2011.31.37%20AM.png)
+![](images/SIMID-1.2/creative-expand-nonlinear.png)
 	
 1.	User clicks on expand button. 
 2.	Creative posts § 4.4.3 SIMID:Creative:expandNonlinear message. 
@@ -1333,7 +1333,7 @@ The address of the landing page.
 
 *Creative:requestNavigation Handling*
 
-![](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/6b9cf8c821ff4521157ea65ccc484ba05a60593e/assets/Screenshot%202026-07-23%20at%2011.32.32%20AM.png)
+![](images/SIMID-1.2/creative-request-navigation.png)
 	
 1.	User clicks on navigation button. 
 2.	Creative posts requestNavigation message. 
@@ -1488,7 +1488,7 @@ The player must follow this workflow for loading an ad. See Diagram - SIMID Load
 
 *SIMID Loading and Initialization*  
 
-![](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/a5ccaecb551e562ab9a9505300d7a4d8faddb017/assets/Screenshot%202026-07-23%20at%2011.33.57%20AM.png)
+![](images/SIMID-1.2/ad-loading-workflow.png)
  
 1.	Player starts listening to `message` event on the window. 
 2.	Player creates hidden `iframe`.  
@@ -1517,7 +1517,7 @@ After the player gets a resolve message Normal Ad Initilaizatioin Sequence, 4, i
 
 *Normal Ad Initilaization Sequence* 
 
-![](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/00147050da31f237d5f5458597c072f907671fd3/assets/Screenshot%202026-07-23%20at%2011.34.53%20AM.png)
+![](images/SIMID-1.2/typical-initialization-workflow.png)
 	
 1.	Creative initializes the session. 
 2.	Player posts `Player:init` message immediately upon session creation. 
@@ -1533,7 +1533,7 @@ After the player gets a resolve message Normal Ad Initilaizatioin Sequence, 4, i
 
 *Normal `Player:startCreative` Sequence* 
 
-![](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/77e2b8a00c540d443b8c9555165b8d331671615e/assets/Screenshot%202026-07-23%20at%2011.35.53%20AM.png)
+![](images/SIMID-1.2/typical-start-creative-workflow.png)
 	
 1.	Media playback begins. 
 2.	Player posts `Player:startCreative`. 
@@ -1548,7 +1548,7 @@ In these situations, the player keeps the iframe invisible and refrains from pos
 
 *Special Creative Initialization Cases* 
 
-![](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/738cd6288338d65745ca489ce733b22eb8825e86/assets/Screenshot%202026-07-23%20at%2011.36.45%20AM.png)
+![](images/SIMID-1.2/uninterrupted-initialization-workflow.png)
 	
 1.	Player initializes ad media playback. 
 2.	Player posts `Player:init` message after ad media playback started. 
@@ -1568,7 +1568,7 @@ If the interactive creative does not resume communication by the playback end, t
 
 *`Player:init resolve` delay* 
 
-![](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/a130fb3d3a9008be430124ed52d9a97199ae88c6/assets/Screenshot%202026-07-23%20at%2011.37.34%20AM.png)
+![](images/SIMID-1.2/creative-delays-init-response.png)
 	
 1.	Player posts `Player:init` message and establishes a timeout. 
 2.	Player starts ad media playback upon timeout expiration. 
@@ -1583,7 +1583,7 @@ The creative may respond with a `reject` based on its internal logic. In respons
 
 *`Player:init reject` Sequence*
 
-![](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/beec2274e614519422191b02ff49d23fe6709227/assets/Screenshot%202026-07-23%20at%2011.38.22%20AM.png)
+![](images/SIMID-1.2/creative-rejects-init.png)
 	
 1.	Player posts `Player:init` message. 
 2.	Creative responds with a `reject`. 
@@ -1650,7 +1650,7 @@ Note: the SIMID interactive component implements skip related behavior and featu
 
 *`Creative:requestSkip` Sequence* 
 
-![](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/847bb8b43adea9c03bfad8d3c3f8244b1b906a5d/assets/Screenshot%202026-07-23%20at%2011.39.11%20AM.png)
+![](images/SIMID-1.2/creative-skips-ad.png)
 
 1.	Creative posts `Creative:requestSkip` message. 
 2.	Player hides the SIMID iframe. 
@@ -1705,7 +1705,7 @@ In the event the interactive component disregards or fails to accommodate player
 
 *`Creative:requestStop` Sequence* 
 
-![](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/7d9afa89ec2b824ccfe2ff66d32fbd30ab92dd18/assets/Screenshot%202026-07-23%20at%2011.40.11%20AM.png)
+![](images/SIMID-1.2/ad-requests-stop.png)
 	
 1.	Creative posts `Creative:requestStop` message. 
 2.	Player hides the SIMID iframe. 
@@ -1730,7 +1730,7 @@ This scenario is only possible when the `variableDurationAllowed` flag is set to
 
 *Known Ad Duration Change Sequence*  
 
-![](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/fd54c1123f947e368f96682bd0e9a4fe1aca6aef/assets/Screenshot%202026-07-23%20at%2011.41.05%20AM.png)
+![](images/SIMID-1.2/ad-duration-change-known-time.png)
 	
 1.	Player starts countdown. Countdown depends on the media progress. 
 2.	Creative posts `requestChangeAdDuration` with the `duration` value greater than zero. 
@@ -1743,7 +1743,7 @@ This scenario is only possible when the `variableDurationAllowed` flag is set to
 
 *Unknown Ad Duration Change Sequence* 
 
-![](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/6e5e0b064bbe0dd88583ef3d40beaa6bb24457c4/assets/Screenshot%202026-07-23%20at%2011.41.48%20AM.png)
+![](images/SIMID-1.2/ad-duration-change-unknown-time.png)
 	
 1.	Player starts countdown. Countdown depends on the media progress. 
 2.	Creative posts `requestChangeAdDuration` with the `duration` value `-2`. 
@@ -1956,7 +1956,7 @@ The player responds to `createSession` with a `resolve` message.
 
 *Typical Session Initialization Sequence*  
 
-![](https://github.com/InteractiveAdvertisingBureau/SIMID/blob/e6f9db1b79f53ffa1f74c653eedc311322ecd416/assets/Screenshot%202026-07-23%20at%2011.42.38%20AM.png)
+![](images/SIMID-1.2/establishing-a-new-session.png)
 	
 1.	The player starts a `createSession` message timeout. 
 2.	The player loads creative. 
