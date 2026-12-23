@@ -1,3 +1,5 @@
+<img src="../images/iab-tech-lab-logo.jpg" alt="IAB Tech Lab" width="240">
+
 # SIMID sample player
 
 The sample player runs a SIMID creative alongside media playback. Use the [hosted demo](https://interactiveadvertisingbureau.github.io/SIMID/examples/player/simid_player.html) to try it without a local setup.

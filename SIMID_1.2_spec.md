@@ -1,3 +1,5 @@
+<img src="images/iab-tech-lab-logo.jpg" alt="IAB Tech Lab" width="240">
+
 # Secure Interactive Media Interface Definition (SIMID) 1.2
 
 ### Editor: 
