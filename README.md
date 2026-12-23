@@ -17,4 +17,4 @@ Try the [sample player](https://interactiveadvertisingbureau.github.io/SIMID/exa
 
 Propose edits to the current specification in [`SIMID_1.2_spec.md`](SIMID_1.2_spec.md).
 
-For maintenance of the SIMID 1.1 post-release snapshot, edit [`index.bs`](_legacy_versions/SIMID-1.1/index.bs) and run [`scripts/build.sh`](scripts/build.sh) to regenerate [`SIMID_1.1_spec_post_release.html`](_legacy_versions/SIMID-1.1/SIMID_1.1_spec_post_release.html). Run [`scripts/watch.sh`](scripts/watch.sh) to rebuild when `index.bs` changes. Include the source and its rebuilt HTML in the same pull request.
+For maintenance of the SIMID 1.1 post-release snapshot, edit [`index.bs`](_legacy_versions/SIMID-1.1/index.bs) and run [`scripts/build.sh`](_legacy_versions/SIMID-1.1/scripts/build.sh) to regenerate [`SIMID_1.1_spec_post_release.html`](_legacy_versions/SIMID-1.1/SIMID_1.1_spec_post_release.html). Run [`scripts/watch.sh`](_legacy_versions/SIMID-1.1/scripts/watch.sh) to rebuild when `index.bs` changes. Include the source and its rebuilt HTML in the same pull request.

@@ -2,7 +2,7 @@
 
 set -e
 
-INPUT=_legacy_versions/SIMID-1.1/index.bs
+INPUT=index.bs
 
 dir="$(cd "$(dirname "$0")" && pwd)"
 cd "$dir/.."
