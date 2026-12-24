@@ -13,7 +13,11 @@ See the [release notes](SIMID_release_notes.md) for the version history and repo
 - [SIMID 1.0.1](https://interactiveadvertisingbureau.github.io/SIMID/_legacy_versions/SIMID-1.0.1/SIMID_1.0.1_spec.html)
 - [SIMID 1.0](https://interactiveadvertisingbureau.github.io/SIMID/_legacy_versions/SIMID-1.0/SIMID_1.0_spec.html)
 
-Try the [sample player](https://interactiveadvertisingbureau.github.io/SIMID/examples/player/simid_player.html) or [run the demo locally](examples/README.md).
+Try the [archived SIMID 1.1 sample player](https://interactiveadvertisingbureau.github.io/SIMID/_legacy_versions/SIMID-1.1/examples/player/simid_player.html) or [run the legacy demo locally](_legacy_versions/SIMID-1.1/examples/README.md).
+
+## Examples
+
+Run the [SIMID 1.2 CTV and SSAI demo](examples/simid-1.2-ctv/README.md) locally. It includes a stitched HLS ad break, five SIMID placements, and a Native Menu tile on a simulated CTV home screen. Use the keyboard as a D-pad to navigate both screens.
 
 ## Contributing
 

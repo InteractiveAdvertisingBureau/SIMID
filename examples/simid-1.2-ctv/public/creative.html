@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SIMID overlay creative</title>
+  <style>
+    * { box-sizing: border-box; }
+    :root { color-scheme: dark; background: transparent; }
+    body { margin: 0; font: 15px system-ui, sans-serif; color: #122a20; }
+    article { padding: 5%; border-radius: 12px; background: #d6f6e6; border-left: 6px solid #29976f; }
+    #pause-ad { background: #eee4ff; border-color: #9267d8; color: #332453; }
+    #in-scene { background: #ffeddc; border-color: #9a6e41; color: #3e291b; }
+    #screensaver { display: grid; align-content: center; height: 100vh; padding: 9%; color: #f3f5ff; background: radial-gradient(ellipse at 85% 0%, #34446e, transparent 55%), linear-gradient(145deg, #10182f, #203452); }
+    #screensaver[hidden] { display: none; }
+    #screensaver .label { color: #c6d7ff; }
+    #screensaver h2 { font-size: clamp(30px, 7vw, 70px); line-height: 1; }
+    #screensaver .instructions { margin-top: 1rem; color: #d8e2ff; }
+    p, h2 { margin: 0; }
+    p { font-size: clamp(10px, 3.6vw, 15px); margin-top: .32rem; }
+    h2 { font-size: clamp(17px, 6vw, 27px); letter-spacing: -.045em; }
+    .label { margin: 0 0 .3rem; font-weight: 650; letter-spacing: .08em; text-transform: uppercase; }
+    #squeezeback { display: grid; width: 100vw; height: 100vh; grid-template-columns: var(--video-width) 1fr; grid-template-rows: var(--video-height) 1fr; color: #fff1dc; }
+    #squeezeback[hidden] { display: none; }
+    .offer, .strap { display: grid; align-content: center; padding: clamp(.5rem, 2.4vw, 1.5rem); background: #583719; }
+    .offer { grid-area: 1 / 2; }
+    .offer h2 { font-size: clamp(.95rem, 2.6vw, 2rem); line-height: 1.08; }
+    .offer p, .strap p { font-size: clamp(.65rem, 1.5vw, 1rem); }
+    .strap { grid-area: 2 / 1 / 3 / 3; border-top: 1px solid #a66934; }
+  </style>
+  <script defer src="/creative.js"></script>
+</head>
+<body>
+  <article id="overlay" hidden>
+    <p class="label">SIMID overlay · Demo creative</p>
+    <h2>Explore the great outdoors</h2>
+    <p>This interactive layer runs while the program keeps playing.</p>
+  </article>
+  <article id="pause-ad" hidden>
+    <p class="label">SIMID Pause ad</p>
+    <h2>Make time for the outdoors</h2>
+    <p>Press Play to pick up where you left off.</p>
+  </article>
+  <article id="in-scene" hidden>
+    <p class="label">SIMID In-Scene ad</p>
+    <h2>Discover Trail Club</h2>
+    <p>Look for the Trail Club sign in the meadow. The sign remains in the scene when you close this card.</p>
+  </article>
+  <section id="screensaver" hidden>
+    <p class="label">SIMID Screensaver ad</p>
+    <h2>Find your next trail</h2>
+    <p class="instructions">Press a direction or Select on your remote to return.</p>
+  </section>
+  <div id="squeezeback" hidden>
+    <aside class="offer">
+      <p class="label">SIMID squeezeback</p>
+      <h2>Take the scenic route</h2>
+      <p>Plan a weekend outdoors.</p>
+    </aside>
+    <div class="strap"><p>Your program is still playing. Close the ad to return to the full view.</p></div>
+  </div>
+</body>
+</html>

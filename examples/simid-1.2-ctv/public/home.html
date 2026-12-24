@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CTV Home · SIMID demo</title>
+  <link rel="stylesheet" href="/home.css">
+  <script defer src="/home.js"></script>
+</head>
+<body>
+  <main>
+    <section id="home-view">
+      <header><p class="eyebrow">IAB Tech Lab · CTV demo</p><h1>Home</h1></header>
+      <nav aria-label="Home tiles">
+        <a id="program" class="tile" href="/">
+          <img src="/fixtures/program-tile.jpg" width="720" height="404" alt="">
+          <span class="tile-caption"><strong>Big Buck Bunny</strong><small>Watch the CTV player</small></span>
+        </a>
+        <a id="sponsored" class="tile" hidden>
+          <span class="ad-art"><span class="sponsored-label">Sponsored</span><img id="ad-image" alt=""></span>
+          <span class="tile-caption"><strong id="ad-title"></strong><small id="ad-description"></small></span>
+        </a>
+      </nav>
+      <p class="instructions">Left and right move focus · Enter selects a tile</p>
+      <p id="home-status" role="status"></p>
+    </section>
+    <section id="offer-view" hidden>
+      <p class="eyebrow">Sponsored · Trail Club</p>
+      <h1>Find a route for your next weekend</h1>
+      <p id="offer-description"></p>
+      <a id="back-home" href="/home#sponsored">Back to Home</a>
+      <p class="instructions">Enter or Back returns to the sponsored tile.</p>
+    </section>
+  </main>
+</body>
+</html>

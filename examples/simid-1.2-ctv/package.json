@@ -1,0 +1,8 @@
+{
+  "name": "simid-1-2-ctv-demo",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": { "start": "node server.cjs" },
+  "engines": { "node": ">=20" },
+  "dependencies": { "hls.js": "1.7.5" }
+}

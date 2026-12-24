@@ -1,0 +1,40 @@
+{
+  "request": {
+    "id": "simid-menu-demo",
+    "imp": [
+      {
+        "id": "menu-tile-1",
+        "native": {
+          "ver": "1.2",
+          "request": "{\"ver\":\"1.2\",\"context\":1,\"contextsubtype\":10,\"plcmttype\":1,\"assets\":[{\"id\":1,\"required\":1,\"title\":{\"len\":35}},{\"id\":2,\"required\":1,\"img\":{\"type\":3,\"w\":190,\"h\":112,\"mimes\":[\"image/png\"]}},{\"id\":3,\"required\":0,\"data\":{\"type\":2,\"len\":100}}],\"eventtrackers\":[{\"event\":1,\"methods\":[1]}]}"
+        }
+      }
+    ],
+    "app": {
+      "id": "simid-ctv-demo",
+      "name": "SIMID CTV demo"
+    },
+    "device": {
+      "devicetype": 3,
+      "w": 1920,
+      "h": 1080
+    }
+  },
+  "response": {
+    "id": "simid-menu-demo",
+    "seatbid": [
+      {
+        "seat": "demo",
+        "bid": [
+          {
+            "id": "trail-club-menu-bid",
+            "impid": "menu-tile-1",
+            "price": 1,
+            "mtype": 4,
+            "adm": "{\"ver\":\"1.2\",\"assets\":[{\"id\":1,\"title\":{\"text\":\"Trail Club\"}},{\"id\":2,\"img\":{\"url\":\"/fixtures/trail-club-sign.png\",\"w\":190,\"h\":112}},{\"id\":3,\"data\":{\"value\":\"Find a route for your next weekend outdoors.\"}}],\"link\":{\"url\":\"/home/trail-club\",\"clicktrackers\":[\"/native-track/click\"]},\"eventtrackers\":[{\"event\":1,\"method\":1,\"url\":\"/native-track/impression\"}]}"
+          }
+        ]
+      }
+    ]
+  }
+}

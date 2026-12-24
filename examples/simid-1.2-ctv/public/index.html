@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SIMID 1.2 CTV demo</title>
+  <link rel="stylesheet" href="/style.css">
+  <script defer src="/hls.min.js"></script>
+  <script defer src="/player.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <div><p class="eyebrow">IAB Tech Lab · Sample player</p><h1>SIMID 1.2 on CTV</h1></div>
+      <p id="status" role="status">Preparing stream…</p>
+    </header>
+
+    <section id="screen" aria-label="Playback">
+      <video id="video" playsinline preload="auto"></video>
+      <div id="start-card">
+        <h2>Big Buck Bunny</h2>
+        <p>Play the stitched stream to see a linear ad break, then an interactive overlay and squeezeback during the program.</p>
+      </div>
+      <div id="creative-slot"></div>
+      <p id="break-label" hidden>Server-inserted ad</p>
+    </section>
+
+    <section aria-label="Player controls">
+      <div class="timeline">
+        <span id="time">0:00</span>
+        <div class="rail" aria-hidden="true">
+          <div id="break-marker" class="marker"></div>
+          <div id="overlay-marker" class="marker"></div>
+          <div id="squeezeback-marker" class="marker"></div>
+          <div id="in-scene-marker" class="marker"></div>
+          <div id="playhead"></div>
+        </div>
+        <span id="duration">0:00</span>
+      </div>
+      <div class="legend"><span class="linear">Stitched ad break</span><span class="nonlinear">SIMID overlay</span><span class="squeeze">SIMID squeezeback</span><span class="scene">In-Scene placement</span></div>
+      <nav id="remote-controls" aria-label="Remote control buttons">
+        <button id="back" disabled aria-label="Back 5 seconds">−5 sec</button>
+        <button id="play" disabled>Play</button>
+        <button id="forward" disabled aria-label="Forward 5 seconds">+5 sec</button>
+        <button id="dismiss" hidden>Dismiss overlay</button>
+        <button id="diagnostics" aria-controls="panel" aria-expanded="false">Stream log</button>
+        <button id="home">Home</button>
+      </nav>
+      <p class="keys">Arrow keys move focus · Enter selects · Space plays or pauses · Escape closes the ad or log</p>
+    </section>
+
+    <section id="panel" aria-label="Stream log" hidden>
+      <label><input type="checkbox" id="timeout"> Simulate creative timeout</label>
+      <ol id="events" aria-label="Playback and SIMID events"></ol>
+    </section>
+  </main>
+</body>
+</html>

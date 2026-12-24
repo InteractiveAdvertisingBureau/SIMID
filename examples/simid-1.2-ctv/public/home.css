@@ -1,0 +1,24 @@
+* { box-sizing: border-box; }
+:root { color-scheme: dark; font-family: system-ui, sans-serif; background: #101216; color: #f4f3f0; }
+body { margin: 0; background: radial-gradient(ellipse at 35% 0%, #333022, transparent 56%); min-height: 100vh; }
+main { width: min(90vw, 1080px); margin: 0 auto; padding: clamp(2rem, 9vh, 6rem) 0; }
+h1, p { margin: 0; }
+h1 { font-size: clamp(2.5rem, 5vw, 4.6rem); line-height: 1.02; letter-spacing: -.05em; }
+.eyebrow { color: #d0c5ab; font-size: .8rem; letter-spacing: .09em; text-transform: uppercase; margin-bottom: .5rem; }
+nav { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(.9rem, 3vw, 2rem); margin-top: 2rem; }
+.tile { display: block; border: 1px solid #454541; border-radius: 12px; background: #202324; color: inherit; text-decoration: none; }
+.tile > img, .ad-art { display: block; width: 100%; aspect-ratio: 16/9; border-radius: 11px 11px 0 0; }
+.tile > img { height: auto; object-fit: cover; }
+.ad-art { position: relative; display: grid; place-items: center; background: radial-gradient(ellipse at 75% 0%, #69734d, transparent 68%), linear-gradient(135deg, #1b3024, #344334); }
+.ad-art img { width: 46%; height: auto; filter: drop-shadow(0 .75rem .55rem #152917); }
+.sponsored-label { position: absolute; top: .75rem; left: .75rem; padding: .3rem .55rem; border-radius: .35rem; background: #162c21; color: #e6f3e2; font-size: .8rem; }
+.tile-caption { display: grid; gap: .27rem; padding: .9rem 1.15rem 1.1rem; }
+.tile strong { font-size: clamp(1.05rem, 2.4vw, 1.65rem); }
+.tile small, .instructions, #home-status { color: #cdd2d2; font-size: clamp(.75rem, 1.6vw, .95rem); }
+.instructions { margin-top: 1.4rem; }
+#home-status { margin-top: .6rem; }
+#offer-view { max-width: 38rem; }
+#offer-description { font-size: 1.15rem; color: #e2e0d9; margin-top: 1rem; }
+#back-home { display: inline-block; margin-top: 1.55rem; padding: .75rem 1.1rem; border-radius: .5rem; background: #f4e5ca; color: #1f1d1a; font-weight: 650; text-decoration: none; }
+:focus-visible { outline: 4px solid #8ce0bd; outline-offset: 5px; }
+[hidden] { display: none !important; }

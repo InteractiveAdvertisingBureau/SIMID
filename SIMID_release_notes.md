@@ -16,7 +16,14 @@ The cleanup gives each specification a versioned filename and distinguishes the 
 
 - The README points to the renamed specifications. The 1.2 table of contents and section references now use anchors within the document.
 - Historical HTML and companion images now live in versioned folders under `_legacy_versions/`. The 1.1 Bikeshed source lives alongside its generated snapshot at [_legacy_versions/SIMID-1.1/index.bs](_legacy_versions/SIMID-1.1/index.bs).
+- The [SIMID 1.1 sample player and its assets](_legacy_versions/SIMID-1.1/examples/README.md) are archived with SIMID 1.1. The former Pages URL at `examples/player/simid_player.html` is retired. Use the [archived player URL](https://interactiveadvertisingbureau.github.io/SIMID/_legacy_versions/SIMID-1.1/examples/player/simid_player.html).
 - The previous paths are retired in this cleanup. Update bookmarks and external links to the new paths when the cleanup is published.
+
+### SIMID 1.2 CTV and SSAI demo
+
+- Added a [local demo](examples/simid-1.2-ctv/README.md) that plays program content and a server-stitched linear ad break in one HLS stream. The player demonstrates the SIMID 1.2 Pause, Screensaver, Overlay, Squeezeback, and In-Scene formats.
+- Added a simulated CTV home screen with a sponsored Menu tile assembled from an OpenRTB Native 1.2 fixture. The tile opens its fixture destination and restores focus on return.
+- The [D-pad checklist](examples/simid-1.2-ctv/README.md#d-pad-verification-checklist) covers all six formats. The demo uses local fixtures and desktop keyboard input. Physical CTV device and remote testing is pending.
 
 ## SIMID 1.2 — December 2022
 
